@@ -42,8 +42,9 @@ UNIVERSE = [
         ("JUNIORBEES", "Nippon India ETF Nifty Next 50 Junior BeES"),
         ("NEXT50IETF", "ICICI Pru Nifty Next 50 ETF")]},
     {"sector": "Midcap 150", "short": "Midcap", "group": "Broad Market", "candidates": [
-        ("MID150BEES", "Nippon India ETF Nifty Midcap 150"),
-        ("MIDCAPETF", "Mirae Asset Nifty Midcap 150 ETF")]},
+                ("MID150BEES", "Nippon India ETF Nifty Midcap 150"),
+        ("MIDCAPETF", "Mirae Asset Nifty Midcap 150 ETF"),
+        ("MOM100", "Motilal Oswal Nifty Midcap 100 ETF")]},
     {"sector": "Smallcap 250", "short": "Smallcap", "group": "Broad Market", "candidates": [
         ("HDFCSML250", "HDFC Nifty Smallcap 250 ETF"),
         ("SMALL250", "Mirae Asset Nifty Smallcap 250 ETF"),
