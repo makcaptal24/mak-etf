@@ -214,8 +214,10 @@ def build_payload(data, demo):
 
 
 def b64(path):
-    return base64.b64encode((HERE / path).read_bytes()).decode()
-
+    p = HERE / path
+    if not p.exists():
+        p = HERE / Path(path).name
+    return base64.b64encode(p.read_bytes()).decode()
 
 def render(payload, out_dir):
     tpl = (HERE / "template.html").read_text(encoding="utf-8")
