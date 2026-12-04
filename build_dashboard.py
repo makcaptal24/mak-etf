@@ -122,6 +122,7 @@ def pick(universe, data):
             rank = (0 if tier == "core" else 1 if tier == "emerging" else 2, -st["turnover"])
             if best is None or rank < best[0]:
                 best = (rank, sym, name, st, tier)
+                print("  ", row["sector"], "->", tried)
         if best is not None and best[4] is not None:
             _, sym, name, st, tier = best
             chosen.append({"row": row, "ticker": sym, "name": name, "st": st, "tier": tier})
