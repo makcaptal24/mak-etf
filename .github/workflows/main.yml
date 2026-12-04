@@ -29,7 +29,7 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Build dashboard
         run: python build_dashboard.py --out site
-            - name: Make PDF
+      - name: Make PDF
         continue-on-error: true
         run: google-chrome --headless=new --no-sandbox --disable-gpu --no-pdf-header-footer --virtual-time-budget=10000 --print-to-pdf=site/MAK_Liquid_ETF_Dashboard.pdf "file://$PWD/site/index.html?pdf=1"
       - uses: actions/upload-pages-artifact@v3
